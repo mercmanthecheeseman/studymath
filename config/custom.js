@@ -19,7 +19,7 @@ button:hover {
 <body>
 
 <div class="game-option">
-    <img src="pizza-tower-preview.jpg">
+    <img src="https://assets-prd.ignimgs.com/2022/12/02/pizza-tower-button-02-1670021139476.jpg">
 
     <h1>PIZZA TOWER</h1>
 
